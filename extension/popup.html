@@ -1,0 +1,13 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Live Context</title>
+<style>
+*{box-sizing:border-box}body{width:345px;padding:19px;margin:0;background:#111423;color:#f4f5ff;font:14px system-ui}header{display:flex;align-items:center;gap:10px;font-size:19px;font-weight:bold}small{color:#abb4d4;font-size:12px}section{margin:16px 0;background:#20263d;border-radius:14px;padding:15px;overflow-wrap:anywhere}b{display:block;font-size:16px;margin:7px 0}label{display:block;margin:12px 0}input{accent-color:#9378ff}select,button{color:white;background:#353c59;padding:9px 12px;border:none;border-radius:9px;font:inherit;cursor:pointer}select{width:100%}button:hover{background:#6858cc}#status{color:#9ee4d6;margin:12px 0}#play{margin-top:10px}h4{margin:0 0 10px}p{line-height:1.5}
+</style>
+<header><img src="icons/icon48.png" width="32" alt="">Live Context <small>Firefox · β1</small></header>
+<section><small id="host"></small><b id="title">Открой обычную вкладку</b><div id="artist"></div><button hidden id="play">Пауза</button></section>
+<h4>Discord Rich Presence</h4>
+<select id="mode"><option value="media">Только играющие медиа</option><option value="all">Любая активная веб-страница</option></select>
+<label><input type="checkbox" id="hide"> Показывать только домен</label>
+<label><input type="checkbox" id="enabled"> Публиковать активность в Discord</label>
+<div id="status"></div><button id="retry">Обновить</button>
+<p><small>Нужен локальный мост Linux. При включении название и автор или домен могут быть видны другим пользователям Discord.</small></p>
+<script src="popup.js"></script></html>
